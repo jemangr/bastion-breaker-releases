@@ -1,6 +1,10 @@
 # 🏰 Bastion Breaker
 
 <p align="center">
+  <img src="screenshots/feature_graphic.webp" width="680" alt="Bastion Breaker Feature Graphic" style="border-radius: 16px;" />
+</p>
+
+<p align="center">
   <img src="screenshots/icon-bastionbreaker.webp" width="128" alt="Bastion Breaker Icon" style="border-radius: 26px;" />
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="screenshots/bb_01_siege_gameplay.png" width="210" alt="Bastion Breaker Live Gameplay" style="border-radius: 16px;" />
@@ -75,6 +79,18 @@ Always get the latest official Android APK build from this permanent link:
 2. Open the downloaded `.apk` file.
 3. If prompted, allow installation from this source once.
 4. Launch **Bastion Breaker** and start your siege!
+
+---
+
+## 🏰 The Bastion Trilogy (`jemangr.app`)
+
+Bastion Breaker is Part 3 of **The Bastion Trilogy**:
+
+- 🛡️ **[Bastion Guard](https://github.com/jemangr/bastion-guard-releases)** — Classic 15-chapter Medieval Tower Defense with 3 Heroes & Dragon Bosses
+- ⚔️ **[Reverse Siege](https://github.com/jemangr/reverse-siege-releases)** — 50-castle Inverted Tower Defense where you plot the siege flank
+- ⛏️ **[Bastion Breaker](https://github.com/jemangr/bastion-breaker-releases)** — Hybrid Idle-Merge Goblin Mining & Cavern Tower Siege
+
+Discover all apps & games at **[jemangr.app](https://jemangr.app)**!
 
 ---
 
